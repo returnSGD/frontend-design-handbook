@@ -1,0 +1,82 @@
+[
+  {
+    "path": "assets/creative-design-brief.md",
+    "sha256": "8b12ad875c5f1154d82bc99114f4cba45a7689b4968814d9c5a42cccd2de123a"
+  },
+  {
+    "path": "assets/employer-brand-design-brief.md",
+    "sha256": "78ca631011925b7c42dae59c851e9941e615fe2abee1870df0e4659658c1349b"
+  },
+  {
+    "path": "assets/review-checklist.md",
+    "sha256": "6f0553fc9d4ee82424860ac0c1c542e3bb18abdf2e8540a10d3b1dfbbbb6109e"
+  },
+  {
+    "path": "CHANGELOG.md",
+    "sha256": "533227d386153d8f7e3d4440515d70ea3c805c6877e1c0c9731dbf37c23dd74a"
+  },
+  {
+    "path": "evals/creative-evals.json",
+    "sha256": "33e09252b925a8474b13fe6a064931ecf31c947c250f55f999b69110799478b2"
+  },
+  {
+    "path": "evals/employer-brand-evals.json",
+    "sha256": "05de7d8fc8e3dad9690db6129e6c9470328e02aabd24eea2cda3c1cc40215e14"
+  },
+  {
+    "path": "evals/README.md",
+    "sha256": "4a587c2e73673974fbb28f661cff7c92baefc0d80d65d33ad90e9f889b36a9ad"
+  },
+  {
+    "path": "evals/rubric.json",
+    "sha256": "cbcf593620c2d84751a9e4c09a973e7e0694eb0992ae916b6a141129518c36c0"
+  },
+  {
+    "path": "evals/triggers.json",
+    "sha256": "90fcb200f669fc12319886f9221b4ad356027a146727d4001dd844b6ca1eb533"
+  },
+  {
+    "path": "references/creative/direction.md",
+    "sha256": "b0810d5a90d110002b93cde2511b970dc9ac5a63f1c5b2ba8486d9b2ef60deba"
+  },
+  {
+    "path": "references/creative/motion.md",
+    "sha256": "f2c3ce82f5aa2ae10664338ab664666198114a502472cc34dad825b9feb389e2"
+  },
+  {
+    "path": "references/employer-brand/direction.md",
+    "sha256": "346f8837fe4635b017729422379183b72795769fe1fdd360dcb1947e52fb724f"
+  },
+  {
+    "path": "references/employer-brand/experience.md",
+    "sha256": "26564b16128bc12ff8bdfc5978a82c98d0425cdbc10f69093c6096a5d25aaf4c"
+  },
+  {
+    "path": "references/reference-sites.md",
+    "sha256": "621dc5aca5114b1d09c38cabb85306c3437d0ec7a096c66a816c85b08b9750a5"
+  },
+  {
+    "path": "references/shared/code-patterns.md",
+    "sha256": "78b75d8baeecd113d39e8cb8a5f1e36f55c7de94b9bcbce6f720cb518bcac1bf"
+  },
+  {
+    "path": "references/shared/implementation.md",
+    "sha256": "2c9e9ddfc61f60d3e64502dc9948c21658004bd9561633048b8deb9560017776"
+  },
+  {
+    "path": "references/shared/pantone-colors.md",
+    "sha256": "b56ec2ad8fa4b1ac3032831dbdea88b4c09a4f8859277889f5fd35fc10734b52"
+  },
+  {
+    "path": "references/shared/visual-qa.md",
+    "sha256": "67d1ea43b2b27bed6865a0ab0c1cc5247efc0e9751e1edf0062106d0cae3aa77"
+  },
+  {
+    "path": "references/shared/visual-system.md",
+    "sha256": "1c3317fb4e88a05882ae23625eb0440b629d522ec54542501dcb393946d0dc6c"
+  },
+  {
+    "path": "SKILL.md",
+    "sha256": "4e547623f2f46e1756428377a0516728b57d03c54ade6b8e3638e8e6bfe71b9d"
+  }
+]

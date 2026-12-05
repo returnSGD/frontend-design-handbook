@@ -1,0 +1,11 @@
+{
+  "baseline_han": 2622,
+  "expanded_han": 33372,
+  "reading_volume_ratio": 12.73,
+  "baseline_core_labs": 8,
+  "added_content_cases": 24,
+  "added_physics_labs": 6,
+  "added_motion_patterns": 12,
+  "time_claim": "阅读与互动时间是学习安排估算；没有用真实访客计时证明停留时间倍数。",
+  "method": "汉字统计排除 HTML 标签和 code/script/style 文本，包含可展开的讲解与练习；实验数量按独立教学任务计。"
+}

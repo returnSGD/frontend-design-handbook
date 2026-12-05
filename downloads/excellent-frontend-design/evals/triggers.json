@@ -1,0 +1,50 @@
+{
+  "skill": "excellent-frontend-design",
+  "test_cases": [
+    {
+      "input": "设计实验性个人作品集",
+      "should_trigger": true,
+      "expected_mode": "creative"
+    },
+    {
+      "input": "设计 AI 产品 Landing Page",
+      "should_trigger": true,
+      "expected_mode": "creative"
+    },
+    {
+      "input": "设计中式恐怖互动网站",
+      "should_trigger": true,
+      "expected_mode": "creative"
+    },
+    {
+      "input": "设计员工关怀平台",
+      "should_trigger": true,
+      "expected_mode": "employer-brand"
+    },
+    {
+      "input": "设计企业文化招聘 Landing Page",
+      "should_trigger": true,
+      "expected_mode": "employer-brand"
+    },
+    {
+      "input": "优化员工福利门户视觉",
+      "should_trigger": true,
+      "expected_mode": "employer-brand"
+    },
+    {
+      "input": "修复员工关怀平台 API 鉴权错误",
+      "should_trigger": false,
+      "expected_mode": null
+    },
+    {
+      "input": "开发普通财务审批后台",
+      "should_trigger": false,
+      "expected_mode": null
+    },
+    {
+      "input": "Write a Python sorting script",
+      "should_trigger": false,
+      "expected_mode": null
+    }
+  ]
+}

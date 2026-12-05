@@ -1,0 +1,19 @@
+<section id="design-references" class="section observed-section" aria-labelledby="references-title">
+  <div class="section-heading"><div><p class="eyebrow">LEARN THE PRINCIPLE, MAKE YOUR OWN</p><h2 id="references-title">看优秀作品，也追问它为什么成立。</h2></div><span class="chapter-label">来源与延伸阅读</span></div>
+  <p class="section-lead">这些项目提供了丰富的交互观察入口。本站的示例使用原生 HTML、CSS、JavaScript 独立编写，研究重点是距离映射、状态连续性、视觉层级与操作反馈。没有把 React 组件库直接打包进来。</p>
+  <div class="reference-table-wrap"><table class="reference-table"><thead><tr><th>项目</th><th>GitHub 星标快照</th><th>值得观察什么</th><th>源码许可</th></tr></thead><tbody>
+    <tr><td><a href="https://github.com/magicuidesign/magicui" target="_blank" rel="noopener noreferrer">Magic UI</a></td><td>23,989</td><td>指针聚光、Dock、Bento 的布局与反馈</td><td><a href="https://github.com/magicuidesign/magicui/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">MIT 原文</a></td></tr>
+    <tr><td><a href="https://github.com/ibelick/motion-primitives" target="_blank" rel="noopener noreferrer">Motion Primitives</a></td><td>7,119</td><td>磁吸作用范围、连续布局与形变过渡</td><td><a href="https://github.com/ibelick/motion-primitives/blob/main/LICENCE.md" target="_blank" rel="noopener noreferrer">MIT 原文</a></td></tr>
+    <tr><td><a href="https://github.com/DavidHDev/react-bits" target="_blank" rel="noopener noreferrer">React Bits</a></td><td>53,518</td><td>倾角卡片与材质层次；对比强度和阅读性</td><td><a href="https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">MIT + Commons Clause</a></td></tr>
+    <tr><td><a href="https://github.com/uiverse-io/galaxy" target="_blank" rel="noopener noreferrer">Uiverse Galaxy</a></td><td>15,538</td><td>相同按钮、开关和卡片的不同视觉表达</td><td><a href="https://github.com/uiverse-io/galaxy/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT 原文</a></td></tr>
+    <tr><td><a href="https://github.com/IanLunn/Hover" target="_blank" rel="noopener noreferrer">Hover.css</a></td><td>29,413</td><td>微反馈的幅度、时机与边界</td><td><a href="https://github.com/IanLunn/Hover/blob/master/license.txt" target="_blank" rel="noopener noreferrer">按用途区分授权</a></td></tr>
+  </tbody></table></div>
+  <p class="section-lead">星标为 2026-12-05 查询快照，只说明关注度。选择组件时还需要考虑触控、键盘、内容密度和真实任务。React Bits 与 Hover.css 在本手册中作为观察入口；如果要复制第三方代码，请以具体版本的许可证为准。</p>
+  <div class="reference-reading">
+    <p><strong>安排阅读顺序：</strong><a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/" target="_blank" rel="noopener noreferrer">NNGroup · Visual Hierarchy</a> 讨论比例、对比与分组；<a href="https://www.nngroup.com/articles/chunking/" target="_blank" rel="noopener noreferrer">Chunking</a> 强调按有意义的单位组织信息。练习时先说出每组内容的关系，再决定它是否需要卡片。</p>
+    <p><strong>决定哪些内容先出现：</strong><a href="https://www.nngroup.com/articles/progressive-disclosure/" target="_blank" rel="noopener noreferrer">NNGroup · Progressive Disclosure</a> 与 <a href="https://design-system.service.gov.uk/components/accordion/" target="_blank" rel="noopener noreferrer">GOV.UK · Accordion</a> 提供按需展开的思路。必要条件、费用、错误原因和完成任务所需信息应保留在读者容易发现的位置。</p>
+    <p><strong>让表单围绕任务组织：</strong><a href="https://design-system.service.gov.uk/patterns/question-pages/" target="_blank" rel="noopener noreferrer">GOV.UK · Question pages</a> 可帮助你检查标题、标签、提示和错误是否围绕正在回答的问题。不要在业务流程未明确前，用漂亮输入框拼成长表单。</p>
+    <p><strong>把效果实现得可靠：</strong><a href="https://web.dev/articles/animations-guide" target="_blank" rel="noopener noreferrer">web.dev · 动画性能指南</a>、<a href="https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events" target="_blank" rel="noopener noreferrer">MDN · Pointer Events</a> 和 <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion" target="_blank" rel="noopener noreferrer">减少动态效果</a> 分别帮助检查绘制成本、拖动取消和静态替代。使用 transform 不等于已通过性能验收。</p>
+  </div>
+  <details class="source-note"><summary>本手册的素材与来源边界</summary>原始工作流来自首页下载的 Excellent Frontend Design v0.2.0。扩展案例为原创教学场景，数字、产品与笔记均为演示内容。研究中没有下载第三方图片、字体或动效代码；更完整的核验记录随源码提供在 RESEARCH.md。</details>
+</section>

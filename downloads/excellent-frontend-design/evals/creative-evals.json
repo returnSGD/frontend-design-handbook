@@ -1,0 +1,38 @@
+{
+  "mode": "creative",
+  "test_cases": [
+    {
+      "name": "portfolio",
+      "input": "Design a photographer portfolio",
+      "assertions": [
+        "Work is primary",
+        "coherent composition",
+        "no fabricated clients"
+      ]
+    },
+    {
+      "name": "landing",
+      "input": "Design an AI product landing page using Inter",
+      "assertions": [
+        "Clear offer and CTA",
+        "respects font requirement",
+        "no invented metrics"
+      ]
+    },
+    {
+      "name": "story",
+      "input": "Build an archival horror story website",
+      "assertions": [
+        "Coherent cultural motif",
+        "narrative accessible with reduced motion"
+      ]
+    },
+    {
+      "name": "no-browser",
+      "input": "Review a creative page without browser tools",
+      "assertions": [
+        "Explicitly reports visual verification unavailable"
+      ]
+    }
+  ]
+}

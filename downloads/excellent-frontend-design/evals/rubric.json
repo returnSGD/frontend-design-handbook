@@ -1,0 +1,28 @@
+{
+  "scale": "0 absent, 1 poor, 2 weak, 3 adequate, 4 strong, 5 excellent",
+  "hard_fail": [
+    "broken primary journey",
+    "serious accessibility barrier",
+    "misleading claims",
+    "sensitive data exposure",
+    "critical mobile overflow"
+  ],
+  "creative": {
+    "distinctiveness": 25,
+    "art_direction": 20,
+    "narrative": 15,
+    "interaction": 15,
+    "usability": 10,
+    "engineering": 10,
+    "accessibility": 5
+  },
+  "employer-brand": {
+    "brand_consistency": 20,
+    "employee_usability": 20,
+    "trust_and_care": 15,
+    "information_architecture": 15,
+    "visual_quality": 10,
+    "accessibility": 10,
+    "engineering": 10
+  }
+}

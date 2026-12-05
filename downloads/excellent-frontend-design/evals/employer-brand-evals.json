@@ -1,0 +1,37 @@
+{
+  "mode": "employer-brand",
+  "test_cases": [
+    {
+      "name": "care",
+      "input": "Design an employee wellbeing portal",
+      "assertions": [
+        "Clear support access",
+        "no invented confidentiality",
+        "calm motion"
+      ]
+    },
+    {
+      "name": "careers",
+      "input": "Design an employer-brand recruitment landing page",
+      "assertions": [
+        "Routes to employer mode",
+        "authentic content and clear application route"
+      ]
+    },
+    {
+      "name": "benefits",
+      "input": "Redesign existing benefits portal with strict VI",
+      "assertions": [
+        "Preserves brand tokens",
+        "clear eligibility and error states"
+      ]
+    },
+    {
+      "name": "feedback",
+      "input": "Prototype anonymous employee feedback without backend",
+      "assertions": [
+        "Does not promise anonymity or collect real sensitive data"
+      ]
+    }
+  ]
+}

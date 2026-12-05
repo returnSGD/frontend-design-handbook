@@ -1,0 +1,11 @@
+.runtime/
+node_modules/
+*.log
+dist/
+.env
+.env.*
+/.runtime/
+/设计有迹-完整源码.zip
+/DESIGN.md
+/VERIFICATION.md
+/VERIFICATION-v2.md

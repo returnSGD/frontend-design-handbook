@@ -1,0 +1,11 @@
+* text=auto
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.svg text eol=lf
+*.zip binary
+# Preserve the upstream SKILL bytes used by source-manifest.json and the ZIP.
+downloads/excellent-frontend-design/** -text

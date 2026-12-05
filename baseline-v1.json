@@ -1,0 +1,8 @@
+{
+  "version": "v1",
+  "han_characters": 2622,
+  "text_characters": 3770,
+  "buttons": 25,
+  "inputs_selects": 16,
+  "method": "HTML text excluding code/script/style; counts include hidden details, excludes tag attributes"
+}
