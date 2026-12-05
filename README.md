@@ -36,6 +36,7 @@ node server.mjs
 - `styles.css`：视觉变量、桌面与移动布局、打印及减少动态效果样式。
 - `app.js`：对比、实验控件、模拟状态、代码复制与清单记录。
 - `favicon.svg`：本地绘制的网站图标。
+- `typography.css` 与 `assets/fonts/`：标题思源宋体、正文思源黑体的站内 WOFF2 字符子集、排版规则与字体许可；不请求第三方字体服务。
 - `downloads/excellent-frontend-design.zip`：原始 SKILL 完整包，包含单一技能根目录。
 - `downloads/excellent-frontend-design/`：可单独阅读、下载的原始文件。
 - `server.mjs`：使用 Node 内置模块的本地静态服务。

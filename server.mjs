@@ -4,8 +4,8 @@ import { resolve, relative, extname, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const projectRoot = fileURLToPath(new URL('.', import.meta.url));
-const publicFiles = new Set(['/index.html', '/styles.css', '/app.js', '/favicon.svg', '/content-atlas.css', '/content-atlas.js', '/physics-labs.css', '/physics-labs.js', '/pattern-gallery.css', '/pattern-gallery.js']);
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.md': 'text/plain; charset=utf-8', '.json': 'application/json; charset=utf-8', '.zip': 'application/zip' };
+const publicFiles = new Set(['/index.html', '/styles.css', '/app.js', '/favicon.svg', '/content-atlas.css', '/content-atlas.js', '/physics-labs.css', '/physics-labs.js', '/pattern-gallery.css', '/pattern-gallery.js', '/typography.css', '/assets/fonts/fieldnotes-han-sans-sc.woff2', '/assets/fonts/fieldnotes-han-serif-sc.woff2']);
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.md': 'text/plain; charset=utf-8', '.json': 'application/json; charset=utf-8', '.zip': 'application/zip', '.woff2': 'font/woff2' };
 
 export function createHandbookServer(root = projectRoot) {
   const server = createServer(async (request, response) => {
