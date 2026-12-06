@@ -27,7 +27,7 @@ body { line-height: 1.8; }
 h1, h2, .section-heading h2, .download-card h2,
 .editorial-copy h3, .ca-group-heading h3, .ca-lesson-heading > h4,
 .fx-lab-heading h3, .fx-conclusion h3, .pg-heading h3,
-.pg-demo-dialog h3 {
+.pg-demo-dialog h3, .dd-lesson-title, .dd-review-title {
   font-family: var(--font-heading);
   font-weight: 600;
   letter-spacing: .012em;
@@ -45,7 +45,7 @@ h1 {
 .route-panel > p, .brief-example > p, .rule-row p,
 .ca-diagnosis p, .ca-depth p, .ca-exercise p,
 .fx-teaching p, .fx-conclusion p, .pg-notes p,
-.pg-intro p, .reference-reading p {
+.pg-intro p, .reference-reading p, .dd-reading p, .dd-brief p {
   letter-spacing: .012em;
   line-height: var(--reading-line-height);
 }

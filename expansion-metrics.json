@@ -1,9 +1,10 @@
 {
   "baseline_han": 2622,
-  "expanded_han": 33372,
-  "reading_volume_ratio": 12.73,
+  "expanded_han": 35894,
+  "reading_volume_ratio": 13.69,
   "baseline_core_labs": 8,
   "added_content_cases": 24,
+  "added_design_decisions": 3,
   "added_physics_labs": 6,
   "added_motion_patterns": 12,
   "time_claim": "阅读与互动时间是学习安排估算；没有用真实访客计时证明停留时间倍数。",

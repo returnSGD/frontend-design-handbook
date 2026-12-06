@@ -88,7 +88,7 @@
 .learning-map { padding:30px 0; border-bottom:1px solid var(--line); }
 .learning-map h2 { font-size:22px; margin-bottom:12px; }
 .learning-map > p { font-size:16px; color:var(--muted); }
-.learning-paths { display:grid; grid-template-columns:repeat(3,1fr); gap:15px; margin-top:20px; }
+.learning-paths { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; margin-top:20px; }
 .learning-paths a { background:#edf1e5; padding:18px; border:1px solid #ccd6bf; border-radius:6px; }
 .learning-paths strong { font-size:17px; display:block; }
 .learning-paths span { display:block; font-size:14px; margin-top:8px; color:#57654b; }

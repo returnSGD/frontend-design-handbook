@@ -10,6 +10,7 @@ const report = {
   reading_volume_ratio: Number((han / baseline.han_characters).toFixed(2)),
   baseline_core_labs: 8,
   added_content_cases: 24,
+  added_design_decisions: (html.match(/data-decision="/g)||[]).length,
   added_physics_labs: (html.match(/data-fx="/g)||[]).length,
   added_motion_patterns: (html.match(/data-pattern="/g)||[]).length,
   time_claim: '阅读与互动时间是学习安排估算；没有用真实访客计时证明停留时间倍数。',

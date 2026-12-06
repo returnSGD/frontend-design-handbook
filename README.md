@@ -1,8 +1,10 @@
 # 设计有迹 · 前端设计快速手册
 
-当前版本：**v2 扩展实践版**。保留 8 组基础学习实验，新增 24 个内容呈现案例、6 个物理交互实验与 12 组常用动效，共 50 个独立学习实验。阅读规模由 `baseline-v1.json` 与 `expansion-metrics.json` 使用同一统计口径比较；实际学习时长取决于操作与阅读深度。
+当前版本：**v2 扩展实践版**。包含 8 组基础学习实验、24 个内容呈现案例、3 组设计判断实验、6 个物理交互实验与 12 组常用动效，共 53 个独立学习实验。阅读规模由 `baseline-v1.json` 与 `expansion-metrics.json` 使用同一统计口径比较；实际学习时长取决于操作与阅读深度。
 
 这是一个可直接编辑的原生网站，没有第三方运行时依赖，内容依据 [Excellent Frontend Design v0.2.0](./downloads/excellent-frontend-design/SKILL.md)。
+
+设计判断章节参考 [Anthropic 的 frontend-design](https://github.com/anthropics/skills/blob/41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f/skills/frontend-design/SKILL.md)，以原创教学场景展开首屏选择、装饰取舍和整页动效编排。首页下载包继续保留原始 SKILL，便于核对来源与校验和。
 
 ## 部署到 Cloudflare Pages
 
@@ -44,6 +46,7 @@ node server.mjs
 - `DEPLOYMENT.md`：Cloudflare Pages 连接仓库与部署设置。
 - `tools/build-pages.mjs`：生成只包含网站资源的 `dist/` 目录，验证页面引用的本地文件。
 - `content-atlas.html / .css / .js`：24 个内容呈现案例，包含正反例、具体练习和解释。
+- `design-decisions.html / .css / .js`：三种首屏、装饰删减和整页动效对照，以及实现前的设计自评。
 - `physics-labs.html / .css / .js`：液态融合、弹性滑块、磁吸、高斯 Dock、滑动归档和黑钛 3D 卡片。
 - `pattern-gallery.html / .css / .js`：12 组日常动效的独立实验。
 - `references-section.html` 与 `RESEARCH.md`：GitHub 项目、原始设计文档、核验日期与源码许可链接。
@@ -72,7 +75,7 @@ node --check server.mjs
 
 ## 扩展内容的维护
 
-基础内容直接编辑 `index.html`。内容图谱、物理实验和参考资料分别编辑对应 `.html` 片段；常用动效的说明编辑 `tools/build-pattern-gallery.mjs`。然后执行：
+基础内容直接编辑 `index.html`。内容图谱、设计判断、物理实验和参考资料分别编辑对应 `.html` 片段；常用动效的说明编辑 `tools/build-pattern-gallery.mjs`。然后执行：
 
 ```powershell
 npm run build:handbook
@@ -82,4 +85,4 @@ npm test
 
 组装器只替换 index.html 的 `EXTENDED HANDBOOK START / END` 标记区域，保留基础内容。CSS 和 JS 始终独立交付，页面不请求外部 CDN、图片或字体。
 
-完整学习建议拆为数次：基础篇热身，24 个内容案例每次学习一组，六种物理效果逐个调参，最后完成十二种动效与交付检查。每个实验先预测结果，再观察正反例，改变一个参数，尝试键盘或减少动态效果，最后回答练习。不要以滚到页面底部代替理解与验证。
+完整学习建议拆为数次：基础篇热身，24 个内容案例每次学习一组，再用三组设计判断对照练习取舍，接着逐个调整六种物理效果的参数，最后完成十二种动效与交付检查。每个实验先预测结果，再观察正反例，改变一个参数，尝试键盘或减少动态效果，最后回答练习。不要以滚到页面底部代替理解与验证。

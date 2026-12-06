@@ -1,7 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 const root = new URL('../',import.meta.url);
 let html = await readFile(new URL('index.html',root),'utf8');
-const fragments = ['content-atlas','physics-labs','pattern-gallery','references-section'];
+const fragments = ['content-atlas','design-decisions','physics-labs','pattern-gallery','references-section'];
 const content = (await Promise.all(fragments.map(name => readFile(new URL(`${name}.html`,root),'utf8')))).join('\n');
 const start = '<!-- EXTENDED HANDBOOK START -->';
 const end = '<!-- EXTENDED HANDBOOK END -->';

@@ -9,6 +9,7 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./content-atlas.css">
+  <link rel="stylesheet" href="./design-decisions.css">
   <link rel="stylesheet" href="./physics-labs.css">
   <link rel="stylesheet" href="./pattern-gallery.css">
   <link rel="stylesheet" href="./typography.css">
@@ -16,6 +17,7 @@
   <link rel="preload" href="./assets/fonts/fieldnotes-han-serif-sc.woff2" as="font" type="font/woff2" crossorigin>
   <script src="./app.js" defer></script>
   <script src="./content-atlas.js" defer></script>
+  <script src="./design-decisions.js" defer></script>
   <script src="./physics-labs.js" defer></script>
   <script src="./pattern-gallery.js" defer></script>
 </head>
@@ -42,6 +44,7 @@
       <a href="#checklist" class="nav-item"><span class="nav-icon" aria-hidden="true">☑</span>交付前的检查</a>
       <p class="nav-label nav-label--chapters">进阶 · 案例与实验</p>
       <a href="#content-atlas" class="nav-item"><span class="nav-icon" aria-hidden="true">▦</span>内容呈现图谱<span class="nav-tag">24 课</span></a>
+      <a href="#design-decisions" class="nav-item"><span class="nav-icon" aria-hidden="true">◇</span>设计判断实验<span class="nav-tag">3 组</span></a>
       <a href="#advanced-labs" class="nav-item"><span class="nav-icon" aria-hidden="true">◈</span>物理交互实验<span class="nav-tag">6 组</span></a>
       <a href="#pattern-gallery" class="nav-item"><span class="nav-icon" aria-hidden="true">◌</span>常用动效对照<span class="nav-tag">12 组</span></a>
       <a href="#design-references" class="nav-item"><span class="nav-icon" aria-hidden="true">⌘</span>来源与延伸阅读</a>
@@ -79,8 +82,8 @@
 
     <section class="learning-map" aria-labelledby="learning-map-title">
       <p class="eyebrow">CHOOSE A PATH. TAKE YOUR TIME.</p><h2 id="learning-map-title">从快速入门，到完整的设计练习。</h2>
-      <p>基础篇之后，继续探索 24 个内容呈现案例、6 个物理交互实验和 12 组常用动效。每组都包含操作、拆解与练习；可以随时用目录跳转。</p>
-      <div class="learning-paths"><a href="#content-atlas"><strong>把内容讲清楚</strong><span>阅读顺序、卡片布局、状态与信任。先看正反例，再完成具体任务。</span><small>24 个案例 · 建议分 4 次学习</small></a><a href="#advanced-labs"><strong>让交互有触感</strong><span>液态融合、弹性滑块、磁吸、Dock、归档折叠与黑钛反光。</span><small>6 个实验 · 每组预留 5–10 分钟</small></a><a href="#pattern-gallery"><strong>把日常细节用对</strong><span>聚光、序列、骨架、数字、轮播、撤销与对话框等 12 组演示。</span><small>12 组对照 · 每组预留 3–5 分钟</small></a></div>
+      <p>基础篇之后，先通过 24 个内容案例练习表达，再用 3 组综合对照判断首屏、装饰与动效的取舍，最后探索 6 个物理交互实验和 12 组常用动效。每一步都有操作、拆解与练习，也可以按目录选择感兴趣的主题。</p>
+      <div class="learning-paths"><a href="#content-atlas"><strong>把内容讲清楚</strong><span>阅读顺序、卡片布局、状态与信任。先看正反例，再完成具体任务。</span><small>24 个案例 · 建议分 4 次学习</small></a><a href="#design-decisions"><strong>让每个选择有依据</strong><span>比较同一个项目的首屏形式，再练习装饰取舍与整页动效编排。</span><small>3 组综合对照 · 先预测，再验证</small></a><a href="#advanced-labs"><strong>让交互有触感</strong><span>液态融合、弹性滑块、磁吸、Dock、归档折叠与黑钛反光。</span><small>6 个实验 · 每组预留 5–10 分钟</small></a><a href="#pattern-gallery"><strong>把日常细节用对</strong><span>聚光、序列、骨架、数字、轮播、撤销与对话框等 12 组演示。</span><small>12 组对照 · 每组预留 3–5 分钟</small></a></div>
       <p class="source-note">学习时间是按阅读与练习步骤给出的安排建议；实际停留时间取决于你的熟悉程度与练习深度。</p>
       <label class="check-label js-only" style="margin-top:18px"><input id="handbook-reduce-motion" type="checkbox">全站减少动态效果（保留所有内容与操作）</label>
     </section>
@@ -100,7 +103,7 @@
     <section id="direction" class="section observed-section" aria-labelledby="direction-title">
       <div class="section-heading"><div><p class="eyebrow">START WITH A REASON</p><h2 id="direction-title">先确定方向，再开始画<span class="accent-dot">。</span></h2></div><span class="chapter-label">方向与内容</span></div>
       <div class="editorial-split"><div class="editorial-copy"><h3>页面为谁服务？<br>希望他们做什么？</h3><p>不要先选一种“高级感”。先明确受众、内容和行动，再选择与之相符的表达。鲜艳与克制都可以成立，关键是适合场景。</p><ul class="plain-list"><li><span>受众</span>新访客、候选人，还是需要办事的员工？</li><li><span>目标</span>理解产品、获取信息，还是完成一个任务？</li><li><span>事实</span>哪些内容已确认？哪些只是演示占位？</li></ul></div><div class="route-panel"><div class="segmented segmented--full js-only" role="group" aria-label="选择设计路线"><button data-route="creative" aria-pressed="true">创意与表达</button><button data-route="employer" aria-pressed="false">品牌与员工体验</button></div><p class="route-kicker" id="route-kicker">适用：作品集 / 产品页 / 数字展览</p><h3 id="route-title">有记忆点，也有清晰的路径。</h3><p id="route-description">用一致的构图、字体与视觉母题表达主题，让动效承担揭示、连续性或反馈的任务。保留导航、原生滚动和退出路径。</p><div class="brief-example"><span class="label-caps">一句话设计 Brief</span><p id="brief-text">面向第一次接触产品的独立创作者，用清晰的编辑式排版介绍协作工具，让访客理解用途并开始一个项目。</p><button class="text-link js-only" data-copy-target="brief-text">复制这段 Brief <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button></div></div></div>
-      <details class="source-note"><summary>本节依据</summary><a href="./downloads/excellent-frontend-design/SKILL.md">SKILL.md / Route first</a>，<a href="./downloads/excellent-frontend-design/references/creative/direction.md">创意方向</a>与<a href="./downloads/excellent-frontend-design/references/employer-brand/experience.md">员工体验规范</a>。内部服务需明确适用条件、日期、联系人和下一步；不可虚构政策、员工证言或匿名保证。</details>
+      <p class="section-lead">方向明确后，还要决定什么先被看见。到<a class="text-link" href="#design-decisions">设计判断实验</a>中，为同一个项目比较三种首屏形式，并说明选择的理由。</p><details class="source-note"><summary>本节依据</summary><a href="./downloads/excellent-frontend-design/SKILL.md">SKILL.md / Route first</a>，<a href="./downloads/excellent-frontend-design/references/creative/direction.md">创意方向</a>与<a href="./downloads/excellent-frontend-design/references/employer-brand/experience.md">员工体验规范</a>。内部服务需明确适用条件、日期、联系人和下一步；不可虚构政策、员工证言或匿名保证。</details>
     </section>
 
     <section id="typography" class="section observed-section" aria-labelledby="type-title">
@@ -160,7 +163,7 @@
 
     <section id="motion" class="section section--motion observed-section" aria-labelledby="motion-title">
       <div class="section-heading"><div><p class="eyebrow">MOTION WITH A PURPOSE</p><h2 id="motion-title">让动效，解释变化<span class="accent-dot">。</span></h2></div><span class="chapter-label">动效实验室</span></div>
-      <p class="section-lead">反馈、揭示、空间连续性——先说清楚“为什么动”，再调整“怎么动”。下面所有效果均由你主动播放。</p>
+      <p class="section-lead">反馈、揭示、空间连续性——先说清楚“为什么动”，再调整“怎么动”。下面所有效果均由你主动播放。完成局部练习后，还可以到<a class="text-link" href="#dd-motion">整页动效对照</a>，观察多个效果同时出现时如何分配注意力。</p>
       <div class="motion-lab"><div class="motion-toolbar"><div class="segmented js-only" role="group" aria-label="选择动效示例"><button data-motion="feedback" aria-pressed="true">按钮反馈</button><button data-motion="reveal" aria-pressed="false">内容进入</button><button data-motion="continuity" aria-pressed="false">空间过渡</button></div><label class="check-label motion-preference js-only"><input id="reduce-motion" type="checkbox">减少动态效果</label></div><p id="motion-preference-note" class="motion-preference-note">效果保持静止，点击重播后开始。</p>
         <div class="motion-comparison"><div class="motion-example motion-example--bad"><div class="motion-example-heading"><span class="verdict verdict--bad">×</span><strong>动作太多，目的太少</strong><span>1100ms / 夸张位移</span></div><div class="motion-stage" id="motion-bad"><div class="animated-target demo-save"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>保存改动</div></div></div><div class="motion-example motion-example--good"><div class="motion-example-heading"><span class="verdict verdict--good">✓</span><strong>及时、克制、可理解</strong><span id="motion-good-meta">180ms / 自然减速</span></div><div class="motion-stage" id="motion-good"><div class="animated-target demo-save"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>保存改动</div></div></div></div>
         <div class="motion-controls js-only"><div><label for="duration">优秀示例时长 <output id="duration-output" for="duration">180ms</output></label><input id="duration" type="range" min="80" max="800" step="20" value="180"></div><div><label for="easing">缓动曲线</label><div class="select-wrap"><select id="easing"><option value="ease-out">自然减速 ease-out</option><option value="linear">匀速 linear</option><option value="ease-in-out">平滑进出 ease-in-out</option></select></div></div><button class="button button--ink" id="replay-motion"><svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg>重播效果</button></div>
@@ -185,7 +188,7 @@
     <section id="checklist" class="section observed-section" aria-labelledby="checklist-title">
       <div class="section-heading"><div><p class="eyebrow">LOOK AGAIN BEFORE YOU SHIP</p><h2 id="checklist-title">交付之前，再多看一遍<span class="accent-dot">。</span></h2></div><span class="chapter-label">你的交付清单</span></div>
       <p class="section-lead">“能打开”只是开始。用真实内容、真实操作和不同的屏幕，确认每一处选择都站得住脚。</p>
-      <div class="checklist-panel"><div class="checklist-progress"><div><strong>设计完成度自查</strong><span id="check-count" aria-live="polite">已检查 0 / 8 项</span></div><progress id="check-progress" max="8" value="0" aria-label="交付检查进度"></progress><p>勾选记录保存在此浏览器；它是提醒，不是自动验收结果。</p></div><div class="checklist-items" id="checklist-items"><label class="check-item"><input type="checkbox" data-check="purpose"><span><strong>内容与方向</strong>受众、主行动明确；没有虚构数据、证言或已实现能力。</span></label><label class="check-item"><input type="checkbox" data-check="hierarchy"><span><strong>层级与阅读</strong>标题、正文、辅助信息各有职责，长内容也易读。</span></label><label class="check-item"><input type="checkbox" data-check="responsive"><span><strong>响应式布局</strong>实际检查 320 / 390 / 768 / 1440px，确认无横向溢出。</span></label><label class="check-item"><input type="checkbox" data-check="keyboard"><span><strong>键盘与语义</strong>Tab 焦点可见；按钮、链接、标签与错误提示语义正确。</span></label><label class="check-item"><input type="checkbox" data-check="states"><span><strong>交互与异常</strong>主流程、加载、空值、错误、成功与权限状态按业务验证。</span></label><label class="check-item"><input type="checkbox" data-check="contrast"><span><strong>颜色与资源</strong>检查实际对比度；资源来源、许可、替代文本清晰。</span></label><label class="check-item"><input type="checkbox" data-check="motion"><span><strong>动态与性能</strong>减少动态效果可用，无滚动劫持；频繁动画成本已检查。</span></label><label class="check-item"><input type="checkbox" data-check="evidence"><span><strong>验证与证据</strong>运行相关检查、查看实际渲染，如实记录未验证项。</span></label><button id="reset-checklist" class="text-link js-only">重置这份清单 <svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg></button></div></div>
+      <div class="checklist-panel"><div class="checklist-progress"><div><strong>设计完成度自查</strong><span id="check-count" aria-live="polite">已检查 0 / 8 项</span></div><progress id="check-progress" max="8" value="0" aria-label="交付检查进度"></progress><p>勾选记录保存在此浏览器；它是提醒，不是自动验收结果。</p></div><div class="checklist-items" id="checklist-items"><label class="check-item"><input type="checkbox" data-check="purpose"><span><strong>内容与方向</strong>受众、主行动明确；视觉选择有内容依据，没有虚构数据、证言或已实现能力。</span></label><label class="check-item"><input type="checkbox" data-check="hierarchy"><span><strong>层级与阅读</strong>标题、正文、辅助信息各有职责，长内容也易读。</span></label><label class="check-item"><input type="checkbox" data-check="responsive"><span><strong>响应式布局</strong>实际检查 320 / 390 / 768 / 1440px，确认无横向溢出。</span></label><label class="check-item"><input type="checkbox" data-check="keyboard"><span><strong>键盘与语义</strong>Tab 焦点可见；按钮、链接、标签与错误提示语义正确。</span></label><label class="check-item"><input type="checkbox" data-check="states"><span><strong>交互与异常</strong>主流程、加载、空值、错误、成功与权限状态按业务验证；按钮、提示与结果用词一致。</span></label><label class="check-item"><input type="checkbox" data-check="contrast"><span><strong>颜色与资源</strong>检查实际对比度；资源来源、许可、替代文本清晰。</span></label><label class="check-item"><input type="checkbox" data-check="motion"><span><strong>动态与性能</strong>动效主次清楚，减少动态效果可用，无滚动劫持；频繁动画成本已检查。</span></label><label class="check-item"><input type="checkbox" data-check="evidence"><span><strong>验证与证据</strong>运行相关检查、查看实际渲染，如实记录未验证项。</span></label><button id="reset-checklist" class="text-link js-only">重置这份清单 <svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg></button></div></div>
       <details class="source-note"><summary>本节依据</summary><a href="./downloads/excellent-frontend-design/references/shared/visual-qa.md">visual-qa.md</a> 与 <a href="./downloads/excellent-frontend-design/assets/review-checklist.md">review-checklist.md</a>。截图、HTTP 成功、本地测试和真实用户指标证明的事情不同，请分别记录。</details>
     </section>
 
@@ -428,6 +431,55 @@ const snapshot = { item, index };
 // 发布规则应阻止待核实内容被当成事实。</code></pre></div></details>
 <div class="ca-exercise"><span class="ca-tag">动手练习</span><p>切换内容状态，观察页面如何表达确定性。把“所有反馈完全匿名”改成一句不超出已知能力的说明，并列出上线前必须向团队确认的两个问题。</p><details><summary>查看参考答案与验收标准</summary><h5>一种可行的判断</h5><p>如果不知道接收方和日志策略，应写“反馈的接收范围与隐私规则待确认”，并在确认前避免收集敏感内容。需要明确谁能看到原始反馈、是否记录身份、保存多久、是否会转交其他人。只有这些机制实际成立，页面才能作出相应承诺。</p><h5>怎样知道做对了</h5><p>完成标准：每条关键主张有可追溯依据，演示与真实数据清晰区分，来源日期与适用范围可理解。交付审查应把内容真实性与功能、视觉一起检查，而不是等页面发布后再补证据。</p></details></div></article></div><div class="ca-source-note"><strong>延伸阅读与内容依据</strong><p>本图谱将原始 SKILL 的视觉系统、语义实现与验收原则转为原创中文教学案例。可结合 <a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/" target="_blank" rel="noreferrer">NN/g：视觉层级</a>、<a href="https://www.nngroup.com/articles/chunking/" target="_blank" rel="noreferrer">NN/g：内容分块</a>、<a href="https://www.nngroup.com/articles/progressive-disclosure/" target="_blank" rel="noreferrer">NN/g：渐进披露</a>、<a href="https://design-system.service.gov.uk/components/accordion/" target="_blank" rel="noreferrer">GOV.UK：折叠内容</a> 和 <a href="https://design-system.service.gov.uk/patterns/question-pages/" target="_blank" rel="noreferrer">GOV.UK：问题页面</a> 阅读。示例参数是练习起点，并非通用标准答案。</p></div></section>
 
+<section id="design-decisions" class="section observed-section dd-decisions" aria-labelledby="dd-title">
+  <div class="section-heading"><div><p class="eyebrow">从局部细节，走向整体判断</p><h2 id="dd-title">先做判断，再加效果<span class="accent-dot">。</span></h2></div><span class="chapter-label">3 个综合练习</span></div>
+  <p class="section-lead">读过前面的案例，再退后一步看整张页面：首屏该让谁出场，哪些装饰值得保留，多少动画才算恰好？下面沿用同一个虚构项目，把零散的技巧连成一套取舍方法。</p>
+  <div class="dd-brief"><strong>这次，我们为“拾色”做一个网站。</strong><p>“拾色”是一份城市色彩档案。来访者是第一次接触它的设计爱好者，页面要帮助他们理解档案的用途，并探索一组街景配色。以下名称、场景与配色均为教学创作，不代表真实采样或已上线的服务。</p></div>
+
+  <article class="dd-lesson" id="dd-hero-choice" data-decision="hero">
+    <div class="dd-lesson-heading"><span class="dd-topic">首屏表达</span><h3 class="dd-lesson-title">同一个需求，为什么可以有三种开场？</h3><p>首屏不必总是“大标题加三张卡片”。先想想访客最需要理解什么，再决定用文字、作品还是一次小操作开场。切换下方方案，内容与目标保持一致，改变的是解释它们的方式。</p></div>
+    <div class="dd-controls js-only" role="group" aria-label="选择首屏表达方式"><button type="button" data-dd-view="words" aria-pressed="true" aria-controls="dd-view-words">文字先行</button><button type="button" data-dd-view="work" aria-pressed="false" aria-controls="dd-view-work">作品先行</button><button type="button" data-dd-view="experience" aria-pressed="false" aria-controls="dd-view-experience">体验先行</button></div>
+    <div class="dd-hero-stage">
+      <div class="dd-hero dd-hero--words" id="dd-view-words" data-dd-panel="words">
+        <div class="dd-demo-brand">拾色 <span>城市色彩档案</span></div><div class="dd-word-layout"><div><h4>从一条街的颜色，<br>重新认识一座城。</h4><p>记录街景里的明暗与冷暖，把一次经过，变成下一次创作的起点。</p><button type="button" class="dd-primary js-only" data-dd-open="words">探索江岸配色</button></div><div class="dd-word-aside"><div class="dd-color-strips" aria-hidden="true"><i></i><i></i><i></i></div><p>江岸的清晨<br><span>水色、墙面与晨光</span></p></div></div>
+      </div>
+      <div class="dd-hero dd-hero--work" id="dd-view-work" data-dd-panel="work" hidden>
+        <div class="dd-demo-brand">拾色 <span>城市色彩档案</span></div><div class="dd-work-layout"><div class="dd-city-scene" role="img" aria-label="配色示意：暖白天空、青绿江水与灰褐色建筑"><i class="dd-city-sun"></i><i class="dd-city-building dd-city-building--one"></i><i class="dd-city-building dd-city-building--two"></i><i class="dd-city-building dd-city-building--three"></i><i class="dd-city-water"></i><span>江岸的清晨 · 场景示意图</span></div><div><h4>先看见颜色，<br>再读懂一条街。</h4><p>把江水、旧墙与晨光放在一起，看看它们怎样组成安静的画面。</p><button type="button" class="dd-primary js-only" data-dd-open="work">探索江岸配色</button></div></div>
+      </div>
+      <div class="dd-hero dd-hero--experience" id="dd-view-experience" data-dd-panel="experience" hidden>
+        <div class="dd-demo-brand">拾色 <span>城市色彩档案</span></div><div class="dd-experience-layout"><div><h4>换一组颜色，<br>街景会怎样？</h4><p>从下面选择一个时刻，观察同一幅构图的气氛如何变化。</p><div class="dd-palette-choices js-only" role="group" aria-label="选择场景配色"><button type="button" data-dd-palette="morning" aria-pressed="true">江岸清晨</button><button type="button" data-dd-palette="evening" aria-pressed="false">旧城傍晚</button></div><button type="button" class="dd-primary js-only" data-dd-open="experience">探索当前配色</button></div><div class="dd-city-scene dd-city-scene--interactive" role="img" aria-label="当前为江岸清晨配色：暖白天空、青绿江水与灰褐色建筑"><i class="dd-city-sun"></i><i class="dd-city-building dd-city-building--one"></i><i class="dd-city-building dd-city-building--two"></i><i class="dd-city-building dd-city-building--three"></i><i class="dd-city-water"></i><span data-dd-scene-caption>江岸清晨 · 配色示意</span></div></div>
+      </div>
+      <div class="dd-palette-detail" id="dd-palette-detail" hidden><strong data-dd-palette-title>江岸清晨的三种颜色</strong><div class="dd-palette-values"><span><i data-dd-swatch="sky"></i><span data-dd-color="sky">晨光 #EEE6D6</span></span><span><i data-dd-swatch="water"></i><span data-dd-color="water">江水 #6C8F88</span></span><span><i data-dd-swatch="building"></i><span data-dd-color="building">旧墙 #8C7864</span></span></div><p>试着把一种颜色用于背景、一种用于内容分组，再让文字保持清晰。场景里好看的配色，应用到界面时仍要重新检查对比度。</p></div>
+    </div>
+    <p class="dd-status" data-dd-hero-status role="status" aria-live="polite">当前为文字先行：先解释用途，再邀请探索。</p>
+    <div class="dd-reading dd-choice-notes"><div><h4>文字先行：先解决理解问题</h4><p>适合概念陌生、价值需要解释的项目。标题点出街景与城市，正文补充记录颜色的用途，旁边的小色条作为证据。若标题换成“开启无限灵感”，即使字号再大，访客仍不知道档案里有什么。</p></div><div><h4>作品先行：让成果替你介绍</h4><p>当作品本身就能说明质量时，可以先展示。这里的场景示意图解释了颜色之间的关系，文字负责补足背景。真实项目应换成经过许可、能代表内容的作品，避免用不相关的大图挤走行动入口。</p></div><div><h4>体验先行：让一次操作建立理解</h4><p>切换清晨与傍晚，访客直接感受配色的作用。它适合能用短操作讲明白价值的工具；如果必须先注册、等待加载或学习手势，演示反而会成为门槛。触屏与键盘都应能完成同一件事。</p></div></div>
+    <details class="dd-exercise"><summary>练一练：换成你的项目，哪种开场更合适？</summary><p>先写下访客最常问的一个问题，再选择最容易回答它的形式。把项目名称遮住，检查标题、素材与操作是否仍然紧扣题材。三种形式没有固定排名，选择依据是解释成本、素材质量与行动目标。</p></details>
+  </article>
+
+  <article class="dd-lesson" id="dd-decoration-choice" data-decision="decoration">
+    <div class="dd-lesson-heading"><span class="dd-topic">结构与装饰</span><h3 class="dd-lesson-title">拿走一些东西，信息会不会更清楚？</h3><p>标签、编号和边框都能帮助阅读，也可能只是重复强调。逐项关闭下方装饰，看看哪些关系依然成立；再留意真正表示步骤的编号，为什么应该留下。</p></div>
+    <fieldset class="dd-controls dd-decoration-controls js-only"><legend>勾选表示显示这一层装饰</legend><label><input type="checkbox" data-dd-decoration="labels" checked>重复的宣传眉题</label><label><input type="checkbox" data-dd-decoration="numbers" checked>不表示顺序的编号</label><label><input type="checkbox" data-dd-decoration="frames" checked>层层叠加的外框</label></fieldset>
+    <div class="dd-decor-preview" data-dd-decor-preview><div class="dd-decor-shell"><p class="dd-extra-label">发现城市的无限可能</p><h4>按你想记录的线索，开始观察。</h4><p class="dd-decor-intro">下面三类资料可以任选一种，没有先后顺序。</p><div class="dd-archive-list"><div class="dd-archive-item"><span class="dd-extra-number" aria-hidden="true">01</span><div><span class="dd-extra-label">为灵感而生</span><h5>墙面</h5><p>看旧漆、砖缝与阳光留下的色差。</p></div></div><div class="dd-archive-item"><span class="dd-extra-number" aria-hidden="true">02</span><div><span class="dd-extra-label">发现不同视角</span><h5>水面</h5><p>记录倒影、天气与一天里的变化。</p></div></div><div class="dd-archive-item"><span class="dd-extra-number" aria-hidden="true">03</span><div><span class="dd-extra-label">让美好发生</span><h5>店招</h5><p>留意文字、底色与街道之间的关系。</p></div></div></div><div class="dd-real-steps"><strong>第一次记录，可以这样做</strong><ol><li>选一个观察对象</li><li>记录三种主要颜色</li><li>补上地点与光线说明</li></ol></div></div></div>
+    <p class="dd-status" data-dd-decoration-status role="status" aria-live="polite">目前保留 3 层装饰。试着关闭一项，再看分类和步骤是否仍然清楚。</p>
+    <div class="dd-reading"><h4>删减的依据，是信息有没有受损。</h4><p>“墙面、水面、店招”是并列分类，前面的 01、02、03 容易暗示阅读顺序；宣传眉题重复表达情绪，未帮助区分内容。删去这些元素后，分类名称与说明仍然完整。底部的三个步骤则有真实先后关系，编号能帮助执行，应该保留。</p><p>边框也有不同职责：重复套框可以去掉，分类之间的分隔和记录步骤的区域边界仍然有用。不要为了追求干净，把输入框边界、焦点提示和状态标记一起删掉。遇到目录编号、档案编号或引用编号，也要按实际用途判断。</p></div>
+    <details class="dd-exercise"><summary>练一练：给每个视觉元素写一句理由</summary><p>选自己页面上的一张卡片，逐项说明标签、线条、编号与阴影帮助用户理解什么。若理由只剩“填满这里”或“看起来高级”，先移除它，再检查阅读顺序和操作是否受影响。删减不是清空页面，而是让留下来的元素更有分量。</p></details>
+  </article>
+
+  <article class="dd-lesson" id="dd-motion" data-decision="motion">
+    <div class="dd-lesson-heading"><span class="dd-topic">整页动效编排</span><h3 class="dd-lesson-title">效果都好看，放在一起就合适吗？</h3><p>下面两个示例有相同的标题、配色与收藏操作。问题示例让导航、标题、色块和按钮同时表演，改进示例只把配色作为重点。先播放一次，再分别点击收藏，观察自动演出与操作反馈的区别。</p></div>
+    <div class="dd-controls js-only"><button type="button" class="dd-primary" data-dd-play>播放动效对照</button><button type="button" data-dd-stop disabled>停止播放</button><span>每次最多 1.5 秒，可随时停止。</span></div>
+    <div class="dd-motion-pair">
+      <div class="dd-motion-example dd-motion-example--busy"><p class="dd-preview-label">常见问题 · 多处同时争夺注意力</p><div class="dd-mini-page" data-dd-motion-page="busy"><div class="dd-mini-nav" data-dd-busy="nav"><strong>拾色</strong><span>配色档案</span></div><h4 data-dd-busy="heading">把这一组街色，<br>存进你的灵感本。</h4><div class="dd-mini-palette" data-dd-busy="palette" role="img" aria-label="晨光、江水与旧墙三种配色"><i></i><i></i><i></i></div><p>江岸清晨 · 用于观察色彩关系的教学配色。</p><button type="button" class="dd-primary js-only" data-dd-save="busy" aria-pressed="false" data-dd-busy="button">收藏这组配色</button><p class="dd-save-feedback" data-dd-save-status="busy" role="status" aria-live="polite">仅在当前页面模拟收藏。</p></div></div>
+      <div class="dd-motion-example dd-motion-example--focused"><p class="dd-preview-label">改进做法 · 先看重点，再回应操作</p><div class="dd-mini-page" data-dd-motion-page="focused"><div class="dd-mini-nav"><strong>拾色</strong><span>配色档案</span></div><h4>把这一组街色，<br>存进你的灵感本。</h4><div class="dd-mini-palette" data-dd-focus role="img" aria-label="晨光、江水与旧墙三种配色"><i></i><i></i><i></i></div><p>江岸清晨 · 用于观察色彩关系的教学配色。</p><button type="button" class="dd-primary js-only" data-dd-save="focused" aria-pressed="false">收藏这组配色</button><p class="dd-save-feedback" data-dd-save-status="focused" role="status" aria-live="polite">仅在当前页面模拟收藏。</p></div></div>
+    </div>
+    <p class="dd-status" data-dd-motion-status role="status" aria-live="polite">演示尚未播放，所有内容均可直接阅读。收藏操作与播放互相独立。</p>
+    <div class="dd-reading"><h4>把注意力留给读者正在做的事。</h4><p>自动动画会主动取走注意力，所以应该有明确的开场、重点和结束。改进示例先让配色出现，其他信息保持稳定；收藏发生后，按钮与文字再说明结果。这种先后关系，让视觉变化跟随理解和操作，而非同时要求读者观看四件事。</p><p>这本手册保留了许多独立实验，方便逐个学习。在实际产品里，不需要把所有效果都装进同一屏。可以让一个主题场景更鲜明，再让导航、正文和次要按钮安静地支持它。减少动态效果时，两种方案都直接保留静态内容，收藏结果仍由文字说明。</p></div>
+    <details class="dd-exercise"><summary>练一练：为整张页面排一次出场顺序</summary><p>先在纸上圈出唯一最想让访客记住的内容，再列出“自动发生”和“操作后发生”的变化。删掉不能说明用途的自动动画。验收时连续点击播放、切换到其他窗口，再开启减少动态效果，检查页面能否立即停止，并继续完成原来的任务。</p></details>
+  </article>
+
+  <div class="dd-review"><h3 class="dd-review-title">写代码前，先用四个问题审一遍方案。</h3><p>用几句话写清颜色、字体与布局，再画一个简单草图。带着下面的问题检查一次，比边写代码边追加装饰更容易保持方向。</p><ol><li><strong>内容够具体吗？</strong><span>遮住项目名称，这些文字、素材与操作还能让人认出题材吗？</span></li><li><strong>重点够明确吗？</strong><span>首屏先解释什么，最希望访客接着做哪一件事？</span></li><li><strong>装饰有理由吗？</strong><span>每个标签、编号、边框和动画分别表达了什么信息？</span></li><li><strong>任务能完成吗？</strong><span>窄屏、键盘和减少动态效果下，操作与结果是否仍然清楚？</span></li></ol><p class="dd-next">有了整体取舍，再进入下面的物理交互实验：试着为每一种触感找到合适的场景，而不只是把效果做出来。</p></div>
+</section>
+
 <section id="advanced-labs" class="section observed-section fx-section" aria-labelledby="fx-title">
 <div class="section-heading"><div><p class="eyebrow">THE INTERACTION ATELIER</p><h2 id="fx-title">六种触感，拆开来学<span class="accent-dot">。</span></h2></div><span class="chapter-label">进阶交互实验室</span></div>
 <p class="section-lead">从表面张力到距离场，从弹簧到光线：每一组都能亲手操作，也能切换到有意设计的反例。改变一个参数，观察因果，再把这个判断用到自己的项目。</p>
@@ -546,12 +598,13 @@ panel.hidden = !open;
   </tbody></table></div>
   <p class="section-lead">星标为 2026-12-05 查询快照，只说明关注度。选择组件时还需要考虑触控、键盘、内容密度和真实任务。React Bits 与 Hover.css 在本手册中作为观察入口；如果要复制第三方代码，请以具体版本的许可证为准。</p>
   <div class="reference-reading">
+    <p><strong>让设计选择有依据：</strong><a href="https://github.com/anthropics/skills/blob/41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f/skills/frontend-design/SKILL.md" target="_blank" rel="noopener noreferrer">Anthropic · frontend-design</a> 提醒我们从真实题材选择首屏形式，让结构承载信息，并为整页动效安排主次。本站将这些原则转成了三组<a href="#design-decisions">设计判断实验</a>；具体表达仍要结合受众、任务与已有品牌。</p>
     <p><strong>安排阅读顺序：</strong><a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/" target="_blank" rel="noopener noreferrer">NNGroup · Visual Hierarchy</a> 讨论比例、对比与分组；<a href="https://www.nngroup.com/articles/chunking/" target="_blank" rel="noopener noreferrer">Chunking</a> 强调按有意义的单位组织信息。练习时先说出每组内容的关系，再决定它是否需要卡片。</p>
     <p><strong>决定哪些内容先出现：</strong><a href="https://www.nngroup.com/articles/progressive-disclosure/" target="_blank" rel="noopener noreferrer">NNGroup · Progressive Disclosure</a> 与 <a href="https://design-system.service.gov.uk/components/accordion/" target="_blank" rel="noopener noreferrer">GOV.UK · Accordion</a> 提供按需展开的思路。必要条件、费用、错误原因和完成任务所需信息应保留在读者容易发现的位置。</p>
     <p><strong>让表单围绕任务组织：</strong><a href="https://design-system.service.gov.uk/patterns/question-pages/" target="_blank" rel="noopener noreferrer">GOV.UK · Question pages</a> 可帮助你检查标题、标签、提示和错误是否围绕正在回答的问题。不要在业务流程未明确前，用漂亮输入框拼成长表单。</p>
     <p><strong>把效果实现得可靠：</strong><a href="https://web.dev/articles/animations-guide" target="_blank" rel="noopener noreferrer">web.dev · 动画性能指南</a>、<a href="https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events" target="_blank" rel="noopener noreferrer">MDN · Pointer Events</a> 和 <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion" target="_blank" rel="noopener noreferrer">减少动态效果</a> 分别帮助检查绘制成本、拖动取消和静态替代。使用 transform 不等于已通过性能验收。</p>
   </div>
-  <details class="source-note"><summary>本手册的素材与来源边界</summary>原始工作流来自首页下载的 Excellent Frontend Design v0.2.0。扩展案例为原创教学场景，数字、产品与笔记均为演示内容。研究中没有下载第三方图片、字体或动效代码；更完整的核验记录随源码提供在 RESEARCH.md。</details>
+  <details class="source-note"><summary>本手册的素材与来源边界</summary>首页下载包保留原始 Excellent Frontend Design v0.2.0；网站的设计判断部分另参考 Anthropic 的 frontend-design。中文讲解与互动案例由本站编写，产品、数据与业务场景均为教学演示。字体来源与许可见源码 assets/fonts/，参考资料与核验记录见 RESEARCH.md。</details>
 </section>
 
 <!-- EXTENDED HANDBOOK END -->

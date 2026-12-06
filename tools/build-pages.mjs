@@ -7,6 +7,7 @@ const output = resolve(root, 'dist');
 const files = [
   'index.html', 'styles.css', 'app.js', 'favicon.svg',
   'content-atlas.css', 'content-atlas.js',
+  'design-decisions.css', 'design-decisions.js',
   'physics-labs.css', 'physics-labs.js',
   'pattern-gallery.css', 'pattern-gallery.js', 'typography.css', '_headers'
 ];

@@ -3,11 +3,11 @@
     "role": "sans",
     "family": "Fieldnotes Han Sans",
     "file": "fieldnotes-han-sans-sc.woff2",
-    "source_url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2/Variable/WOFF2/TTF/SourceHanSansSC-VF.ttf.woff2",
-    "source_sha256": "cfec773cdc2ea964de8713471c6fd20774bc40617f5567f92efeeccaca6604b0",
-    "subset_sha256": "758d1850d363840fa4a6911feb4e856f251c1a355c916ea359536b04295c16f5",
-    "bytes": 503740,
-    "characters": 1260,
+    "source_url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2/Variable/TTF/SourceHanSansSC-VF.ttf",
+    "source_sha256": "68f866374d8ff04d2103c5b2907f1cab2dbec91ac0fb6ad0b801c6db0c1faa80",
+    "subset_sha256": "470103827eaa333b336ecdc64e6147a3caaee801e88490d5c48cccfe11040dee",
+    "bytes": 521804,
+    "characters": 1294,
     "weight_axes": [
       {
         "min": 250.0,
@@ -21,11 +21,11 @@
     "role": "serif",
     "family": "Fieldnotes Han Serif",
     "file": "fieldnotes-han-serif-sc.woff2",
-    "source_url": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/Variable/WOFF2/TTF/SourceHanSerifSC-VF.ttf.woff2",
-    "source_sha256": "95bee5840bd5bcc68ada7d9c32fbf40af38a7dadeb77bfae4dd26d85b131ce20",
-    "subset_sha256": "45f4df861ec5e8798e58273ad73cfc2e71279901f7e85782654551390a5c0646",
-    "bytes": 677764,
-    "characters": 1260,
+    "source_url": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/Variable/TTF/SourceHanSerifSC-VF.ttf",
+    "source_sha256": "04f163fb935acd9c0caa79e535a43d510a724d25e584d36212e494a9f9db64f4",
+    "subset_sha256": "b62d2568d2fba6326bcadb259950eea74ba7ebbca06530df9f9b257ff21d7e89",
+    "bytes": 700900,
+    "characters": 1294,
     "weight_axes": [
       {
         "min": 250.0,
